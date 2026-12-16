@@ -8,6 +8,8 @@
 ![Azure Key Vault](https://img.shields.io/badge/Azure_Key_Vault-0078D4)
 ![ServiceNow](https://img.shields.io/badge/ServiceNow-293E40)
 
+> **Author:** Gabriel Wolf
+
 ## Overview
 
 This Python service runs on Azure Functions and supports enterprise security teams through account verification, incident containment, and access restoration. It integrates an enterprise account system with Microsoft Entra ID, ServiceNow, and Microsoft Graph.
