@@ -1,6 +1,7 @@
 # Azure IR Function Apps
 
 ![Status](https://img.shields.io/badge/Status-In_Production-success)
+![Scope](https://img.shields.io/badge/Protected_Endpoints-175k%2B_Devices-informational)
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 ![Azure Functions](https://img.shields.io/badge/Azure_Functions-0062AD)
 ![Microsoft Entra ID](https://img.shields.io/badge/Microsoft_Entra_ID-5E5E5E)
